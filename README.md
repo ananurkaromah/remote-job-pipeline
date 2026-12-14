@@ -1,3 +1,5 @@
+> **Status: archived.** This project is no longer maintained. The scheduled pipeline and its cloud resources have been shut down.
+
 # remote-job-pipeline
 
 An automated ETL pipeline that collects **remote Data Engineer / ETL Developer**
